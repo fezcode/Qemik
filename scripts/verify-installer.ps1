@@ -45,7 +45,7 @@ foreach ($dir in @($manifest.dirs | Where-Object { $_ })) {
 }
 
 if ($manifest.app.id -ne 'com.fezcode.qemik' -or $manifest.app.version -ne $Version) { throw 'Incorrect installer identity/version.' }
-if ($manifest.ui.theme -ne 'huh') { throw 'Installer must use the huh theme.' }
+if ($manifest.ui.theme -ne 'glass') { throw 'Installer must use the glass theme.' }
 if (($manifest.steps.type -join ',') -ne 'welcome,license,folder,shortcuts,install,finish') { throw 'Installer must contain all six wizard steps in order.' }
 foreach ($step in $manifest.steps) { if ([string]::IsNullOrWhiteSpace($step.title) -or [string]::IsNullOrWhiteSpace($step.body)) { throw "Wizard step $($step.type) has no title or body." } }
 $licenseFile = $manifest.steps[1].file
