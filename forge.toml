@@ -19,8 +19,8 @@ support_url = "https://github.com/fezcode/Qemik/issues"
 comments    = "QEMU + kemik. Virtual machines, with backbone."
 
 [ui]
-# huh = real Windows 11 Mica backdrop with a step rail, following light/dark.
-theme        = "huh"
+# glass = frosted acrylic over the desktop, matching the other Fezcode installers.
+theme        = "glass"
 window_title = "Qemik ${app.version} Setup"
 
 [install]
